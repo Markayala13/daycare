@@ -1,0 +1,15 @@
+{
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/public/sitemap.xml" },
+    { "source": "/robots.txt", "destination": "/public/robots.txt" }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.thebearscenterlearningllc.com" }],
+      "destination": "https://thebearscenterlearningllc.com/:path*",
+      "permanent": true
+    }
+  ]
+}
